@@ -1,5 +1,6 @@
 from flask import Flask
-from config import db, migrate
+from server.config import db, migrate
+from server.models import Exercise, Workout, WorkoutExercise
 
 app = Flask(__name__)
 
