@@ -9,6 +9,8 @@ flask-migrate = "*"
 marshmallow = "*"
 ipdb = "*"
 flask-sqlalchemy = "*"
+flask-marshmallow = "*"
+marshmallow-sqlalchemy = "*"
 
 [dev-packages]
 
